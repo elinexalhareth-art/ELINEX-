@@ -4,479 +4,98 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#14263d">
-<title>ELINEX | سوقك الإلكتروني</title>
-
+<title>ELINEX | السوق التجاري</title>
 <style>
-:root {
---navy:#14263d;
---blue:#203b59;
---gold:#d5ad60;
---bg:#f4f6f9;
-}
 *{box-sizing:border-box}
-body{
-margin:0;
-font-family:Tahoma,Arial,sans-serif;
-background:var(--bg);
-color:#222;
-}
-header{
-background:linear-gradient(130deg,var(--navy),var(--blue));
-color:white;
-padding:20px;
-}
-.top{
-max-width:1100px;
-margin:auto;
-display:flex;
-align-items:center;
-justify-content:space-between;
-flex-wrap:wrap;
-gap:15px;
-}
-.logo{
-font-size:30px;
-font-weight:900;
-letter-spacing:2px;
-color:var(--gold);
-}
-.top a{
-color:white;
-text-decoration:none;
-margin:5px;
-}
-.hero{
-max-width:1100px;
-margin:30px auto;
-padding:35px 20px;
-text-align:center;
-background:white;
-border-radius:16px;
-}
-.hero h1{color:var(--navy)}
-.hero p{color:#666;line-height:2}
-.search{
-display:flex;
-gap:8px;
-max-width:600px;
-margin:20px auto;
-}
-input,select,textarea{
-width:100%;
-padding:13px;
-border:1px solid #ddd;
-border-radius:9px;
-font-size:15px;
-}
-button{
-border:0;
-border-radius:9px;
-padding:12px 18px;
-background:var(--gold);
-color:#14263d;
-font-weight:bold;
-cursor:pointer;
-}
-button:hover{opacity:.85}
-nav{
-background:var(--blue);
-padding:13px;
-text-align:center;
-}
-nav a{
-color:white;
-text-decoration:none;
-margin:0 12px;
-}
-.container{
-max-width:1100px;
-margin:30px auto;
-padding:0 15px;
-}
-.section-title{
-color:var(--navy);
-border-right:4px solid var(--gold);
-padding-right:12px;
-margin-bottom:20px;
-}
-.categories{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
-gap:12px;
-}
-.category{
-background:white;
-padding:20px 10px;
-text-align:center;
-border-radius:12px;
-cursor:pointer;
-box-shadow:0 2px 8px #0000000a;
-}
-.category:hover{border:1px solid var(--gold)}
-.products{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:18px;
-}
-.card{
-background:white;
-border-radius:13px;
-overflow:hidden;
-box-shadow:0 3px 12px #0000000c;
-}
-.card img{
-width:100%;
-height:175px;
-object-fit:cover;
-background:#eee;
-}
-.card-content{padding:15px}
-.card h3{margin:5px 0;color:var(--navy)}
-.price{
-color:#ad812e;
-font-size:20px;
-font-weight:bold;
-margin:12px 0;
-}
-.card button{width:100%;margin-top:7px}
-.seller{
-background:var(--navy);
-color:white;
-padding:35px 20px;
-text-align:center;
-border-radius:15px;
-}
-.seller h2{color:var(--gold)}
-.form-box{
-max-width:550px;
-margin:20px auto;
-background:white;
-padding:22px;
-border-radius:13px;
-}
-.form-box input,.form-box select{margin-bottom:12px}
-.hidden{display:none}
-footer{
-background:var(--navy);
-color:white;
-text-align:center;
-padding:25px;
-margin-top:40px;
-line-height:2;
-}
-.modal{
-position:fixed;
-inset:0;
-background:#0009;
-display:none;
-align-items:center;
-justify-content:center;
-padding:15px;
-z-index:10;
-}
-.modal-box{
-background:white;
-padding:25px;
-border-radius:15px;
-width:100%;
-max-width:450px;
-max-height:90vh;
-overflow:auto;
-}
-.modal-box input{margin:8px 0}
-.close{
-float:left;
-background:#eee;
-}
-@media(max-width:600px){
-.logo{font-size:25px}
-.search{flex-direction:column}
-nav a{display:inline-block;margin:7px}
-}
+body{margin:0;font-family:Arial;background:#f3f5f8;color:#222}
+header{background:#101b35;color:white;padding:25px;text-align:center}
+header h1{font-size:32px;margin:0;color:#50c5ff}
+header p{margin-bottom:0}
+nav{background:#17294b;padding:14px;text-align:center}
+nav a{color:white;text-decoration:none;margin:10px;font-size:14px}
+.hero{text-align:center;padding:35px 15px;background:white}
+.hero h2{color:#17294b}
+button{background:#087fc2;color:white;border:0;padding:12px 20px;border-radius:8px;font-size:16px}
+.container{padding:20px;max-width:900px;margin:auto}
+.card{background:white;padding:20px;margin:15px 0;border-radius:12px;box-shadow:0 2px 8px #ddd}
+input,select{width:100%;padding:13px;margin:8px 0;border:1px solid #ccc;border-radius:7px}
+footer{text-align:center;background:#101b35;color:white;padding:20px;margin-top:30px}
 </style>
 </head>
-
 <body>
 
 <header>
-<div class="top">
-<div class="logo">ELINEX</div>
-<div>
-<a href="#home">الرئيسية</a>
-<a href="#products">المنتجات</a>
-<a href="#seller">التجار</a>
-<a href="#cart">🛒 السلة (<span id="cartCount">0</span>)</a>
-</div>
-</div>
+<h1>ELINEX</h1>
+<p>منصتك التجارية للتجارة والاستيراد والتصدير</p>
 </header>
 
 <nav>
-<a href="#products">تسوق الآن</a>
-<a href="#categories">الأقسام</a>
-<a href="#seller">سجل كتاجر</a>
+<a href="#home">الرئيسية</a>
+<a href="#market">السوق</a>
+<a href="#add">أضف منتجك</a>
+<a href="#contact">اتصل بنا</a>
 </nav>
 
 <section class="hero" id="home">
-<h1>مرحباً بك في ELINEX</h1>
-<p>منصة تسوق إلكتروني تجمع التجار والمشترين في مكان واحد.<br>
-اكتشف المنتجات والأسعار وتواصل مع التجار بسهولة.</p>
-
-<div class="search">
-<input id="searchInput" placeholder="ابحث عن منتج أو سلعة...">
-<button onclick="searchProducts()">بحث</button>
-</div>
+<h2>أهلاً بك في ELINEX</h2>
+<p>سوق تجاري مفتوح للتجار والموردين والمشترين</p>
+<button onclick="document.getElementById('add').scrollIntoView()">ابدأ الآن</button>
 </section>
 
-<div class="container" id="categories">
-<h2 class="section-title">تسوق حسب الأقسام</h2>
-
-<div class="categories">
-<div class="category" onclick="filterCategory('إلكترونيات')">📱<br>إلكترونيات</div>
-<div class="category" onclick="filterCategory('سيارات')">🚗<br>سيارات</div>
-<div class="category" onclick="filterCategory('منزل')">🏠<br>المنزل</div>
-<div class="category" onclick="filterCategory('ملابس')">👕<br>ملابس</div>
-<div class="category" onclick="filterCategory('أدوات')">🔧<br>أدوات</div>
-<div class="category" onclick="filterCategory('الكل')">🌐<br>جميع المنتجات</div>
-</div>
-</div>
-
-<div class="container" id="products">
-<h2 class="section-title">أحدث المنتجات</h2>
-<div class="products" id="productList"></div>
-</div>
-
-<div class="container" id="seller">
-<div class="seller">
-<h2>هل أنت تاجر؟</h2>
-<p>انضم إلى ELINEX واعرض منتجاتك أمام العملاء.</p>
-<button onclick="openSeller()">سجل كتاجر الآن</button>
-</div>
-</div>
-
-<div class="container" id="cart">
-<h2 class="section-title">سلة المشتريات</h2>
-<div id="cartItems">السلة فارغة حالياً.</div>
-</div>
-
 <div class="container">
-<h2 class="section-title">لماذا ELINEX؟</h2>
-<p>🌍 سوق مفتوح للتجار والموردين.</p>
-<p>💵 الأسعار بالدولار الأمريكي.</p>
-<p>🤝 تواصل مباشر بين البائع والمشتري.</p>
-<p>📦 منتجات محلية ومستوردات من الخارج.</p>
+
+<section class="card" id="market">
+<h2>السوق التجاري</h2>
+<p>اكتشف المنتجات والعروض التجارية</p>
+<div id="products">لا توجد منتجات معروضة حالياً.</div>
+</section>
+
+<section class="card" id="add">
+<h2>إضافة منتج جديد</h2>
+<input id="name" placeholder="اسم المنتج">
+<input id="price" type="number" placeholder="السعر بالدولار">
+<input id="seller" placeholder="اسم التاجر">
+<input id="phone" placeholder="رقم التواصل">
+<button onclick="addProduct()">نشر المنتج</button>
+</section>
+
+<section class="card" id="contact">
+<h2>تواصل معنا</h2>
+<p>ELINEX - بوابتك إلى عالم التجارة</p>
+</section>
+
 </div>
 
 <footer>
-<div class="logo">ELINEX</div>
-<p>سوقك الإلكتروني | Al-Hareth Group</p>
-<p>من سوريا إلى العالم</p>
-<p>جميع الحقوق محفوظة © 2026</p>
+<p>© 2026 ELINEX - جميع الحقوق محفوظة</p>
 </footer>
 
-<div class="modal" id="sellerModal">
-<div class="modal-box">
-<button class="close" onclick="closeSeller()">إغلاق ✕</button>
-<h2>تسجيل تاجر جديد</h2>
-<input id="sellerName" placeholder="اسم التاجر أو الشركة">
-<input id="sellerPhone" placeholder="رقم الهاتف">
-<input id="sellerCountry" placeholder="الدولة والمدينة">
-<input id="sellerEmail" placeholder="البريد الإلكتروني">
-<button onclick="registerSeller()">إرسال طلب التسجيل</button>
-<p id="sellerMessage"></p>
-</div>
-</div>
-
-<div class="modal" id="productModal">
-<div class="modal-box">
-<button class="close" onclick="closeProduct()">إغلاق ✕</button>
-<h2>إضافة منتج جديد</h2>
-<input id="newName" placeholder="اسم المنتج">
-<select id="newCategory">
-<option>إلكترونيات</option>
-<option>سيارات</option>
-<option>منزل</option>
-<option>ملابس</option>
-<option>أدوات</option>
-</select>
-<input id="newPrice" type="number" placeholder="السعر بالدولار">
-<input id="newImage" placeholder="رابط صورة المنتج">
-<input id="newSeller" placeholder="اسم التاجر">
-<button onclick="addProduct()">نشر المنتج</button>
-<p id="productMessage"></p>
-</div>
-</div>
-
 <script>
-const defaultProducts = [
-{
-name:"هاتف ذكي",
-category:"إلكترونيات",
-price:250,
-seller:"ELINEX",
-image:"https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
-},
-{
-name:"ساعة ذكية",
-category:"إلكترونيات",
-price:85,
-seller:"ELINEX",
-image:"https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
-},
-{
-name:"إكسسوارات سيارات",
-category:"سيارات",
-price:45,
-seller:"ELINEX",
-image:"https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=500"
-},
-{
-name:"أدوات منزلية",
-category:"منزل",
-price:60,
-seller:"ELINEX",
-image:"https://images.unsplash.com/photo-1556911220-bff31c812dba?w=500"
-}
-];
-
-let products = JSON.parse(localStorage.getItem("elinexProducts") || "null") || defaultProducts;
-let cart = JSON.parse(localStorage.getItem("elinexCart") || "[]");
-
-function save(){
-localStorage.setItem("elinexProducts",JSON.stringify(products));
-localStorage.setItem("elinexCart",JSON.stringify(cart));
-}
-
-function render(items=products){
-const list=document.getElementById("productList");
-list.innerHTML="";
-if(!items.length){
-list.innerHTML="<p>لا توجد منتجات مطابقة.</p>";
-return;
-}
-items.forEach((p)=>{
-const card=document.createElement("div");
-card.className="card";
-const img=document.createElement("img");
-img.src=p.image || "";
-img.alt=p.name;
-img.onerror=()=>{img.style.display="none"};
-const content=document.createElement("div");
-content.className="card-content";
-const title=document.createElement("h3");
-title.textContent=p.name;
-const category=document.createElement("p");
-category.textContent="القسم: "+p.category;
-const price=document.createElement("div");
-price.className="price";
-price.textContent="$"+p.price;
-const seller=document.createElement("p");
-seller.textContent="البائع: "+p.seller;
-const btn=document.createElement("button");
-btn.textContent="أضف إلى السلة";
-btn.onclick=()=>addCart(p.name);
-content.append(title,category,price,seller,btn);
-card.append(img,content);
-list.append(card);
-});
-}
-
-function searchProducts(){
-const q=document.getElementById("searchInput").value.trim().toLowerCase();
-render(products.filter(p=>
-(p.name+" "+p.category+" "+p.seller).toLowerCase().includes(q)
-));
-}
-
-function filterCategory(cat){
-render(cat==="الكل"?products:products.filter(p=>p.category===cat));
-document.getElementById("products").scrollIntoView();
-}
-
-function addCart(name){
-cart.push(name);
-save();
-updateCart();
-alert("تمت إضافة المنتج إلى السلة");
-}
-
-function updateCart(){
-document.getElementById("cartCount").textContent=cart.length;
-const box=document.getElementById("cartItems");
-if(!cart.length){
-box.textContent="السلة فارغة حالياً.";
-return;
-}
-box.innerHTML="";
-cart.forEach((name,index)=>{
-const item=document.createElement("p");
-item.textContent=name+" ";
-const remove=document.createElement("button");
-remove.textContent="حذف";
-remove.onclick=()=>{
-cart.splice(index,1);
-save();
-updateCart();
-};
-item.append(remove);
-box.append(item);
-});
-}
-
-function openSeller(){
-document.getElementById("sellerModal").style.display="flex";
-}
-function closeSeller(){
-document.getElementById("sellerModal").style.display="none";
-}
-function openProduct(){
-document.getElementById("productModal").style.display="flex";
-}
-function closeProduct(){
-document.getElementById("productModal").style.display="none";
-}
-
-function registerSeller(){
-const name=document.getElementById("sellerName").value.trim();
-const phone=document.getElementById("sellerPhone").value.trim();
-const country=document.getElementById("sellerCountry").value.trim();
-if(!name||!phone||!country){
-alert("يرجى تعبئة الاسم والهاتف والدولة");
-return;
-}
-const sellers=JSON.parse(localStorage.getItem("elinexSellers")||"[]");
-sellers.push({
-name,
-phone,
-country,
-email:document.getElementById("sellerEmail").value
-});
-localStorage.setItem("elinexSellers",JSON.stringify(sellers));
-document.getElementById("sellerMessage").textContent=
-"تم حفظ الطلب على هذا الجهاز بنجاح.";
-}
-
 function addProduct(){
-const name=document.getElementById("newName").value.trim();
-const price=Number(document.getElementById("newPrice").value);
-if(!name||!price||price<=0){
-alert("يرجى إدخال اسم المنتج وسعر صحيح");
+let name=document.getElementById('name').value;
+let price=document.getElementById('price').value;
+let seller=document.getElementById('seller').value;
+let phone=document.getElementById('phone').value;
+
+if(!name||!price||!seller||!phone){
+alert('يرجى تعبئة جميع البيانات');
 return;
 }
-products.unshift({
-name,
-category:document.getElementById("newCategory").value,
-price,
-image:document.getElementById("newImage").value.trim(),
-seller:document.getElementById("newSeller").value.trim()||"تاجر"
-});
-save();
-render();
-document.getElementById("productMessage").textContent="تمت إضافة المنتج على هذا الجهاز.";
-}
 
-render();
-updateCart();
+let product=document.createElement('div');
+product.className='card';
+product.innerHTML='<h3></h3><p></p><p></p><p></p>';
+product.children[0].textContent=name;
+product.children[1].textContent='السعر: $'+price;
+product.children[2].textContent='التاجر: '+seller;
+product.children[3].textContent='التواصل: '+phone;
+document.getElementById('products').appendChild(product);
+
+document.getElementById('name').value='';
+document.getElementById('price').value='';
+document.getElementById('seller').value='';
+document.getElementById('phone').value='';
+}
 </script>
 
 </body>
