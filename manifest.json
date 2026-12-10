@@ -1,0 +1,13 @@
+
+{
+  "name": "ELINEX - Al Hareth",
+  "short_name": "ELINEX",
+  "description": "متجر ELINEX الرسمي",
+  
+"start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#111111"
+}
